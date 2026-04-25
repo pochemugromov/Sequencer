@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Mini Step Sequencer</title>
+    <link rel="icon" href="data:,">
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/styles.css') }}">
+</head>
+<body>
+    <div class="app-shell">
+        <header class="topbar">
+            <div>
+                <p class="eyebrow">Vintage Pattern Composer</p>
+                <h1>Mini Step Sequencer</h1>
+            </div>
+            <div class="status-strip" aria-live="polite">
+                <div class="status-pill" id="statusPill">
+                    <span class="status-dot"></span>
+                    <span id="transportStatus">Loading</span>
+                </div>
+                <div class="stat">
+                    <span class="stat-label">BPM</span>
+                    <strong id="bpmDisplay">--</strong>
+                </div>
+                <div class="stat">
+                    <span class="stat-label">Step</span>
+                    <strong id="currentStepDisplay">--</strong>
+                </div>
+            </div>
+        </header>
+
+        <main class="layout">
+            <section class="panel transport-panel" aria-labelledby="transportTitle">
+                <div class="panel-heading">
+                    <h2 id="transportTitle">Transport</h2>
+                    <span class="muted">16 steps</span>
+                </div>
+                <div class="transport-actions">
+                    <button class="transport-button play" id="playButton" type="button">Play</button>
+                    <button class="transport-button pause" id="pauseButton" type="button">Pause</button>
+                    <button class="transport-button stop" id="stopButton" type="button">Stop</button>
+                </div>
+                <div class="readonly-controls">
+                    <label class="readonly-field">
+                        <span>BPM</span>
+                        <input id="bpmInput" type="number" min="1" step="0.1" value="120">
+                        <small>Updates backend timing through POST /bpm.</small>
+                    </label>
+                    <label class="readonly-field">
+                        <span>Steps</span>
+                        <input type="text" value="16 steps" disabled>
+                    </label>
+                </div>
+            </section>
+
+            <section class="panel grid-panel" aria-labelledby="gridTitle">
+                <div class="panel-heading">
+                    <h2 id="gridTitle">Pattern</h2>
+                    <span class="muted">4 backend tracks</span>
+                </div>
+                <div id="loadingState" class="loading-state">Loading sequencer state...</div>
+                <div id="sequencerGrid" class="sequencer-grid" aria-label="Sequencer grid"></div>
+            </section>
+
+            <aside class="panel inspector-panel" aria-labelledby="inspectorTitle">
+                <div class="panel-heading">
+                    <h2 id="inspectorTitle">Step Inspector</h2>
+                    <span class="muted">Track step editor</span>
+                </div>
+                <div id="inspector"></div>
+            </aside>
+        </main>
+    </div>
+
+    <div id="errorToast" class="error-toast" role="status" aria-live="polite"></div>
+    <script src="{{ url_for('static', filename='js/app.js') }}"></script>
+</body>
+</html>

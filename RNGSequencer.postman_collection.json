@@ -1,0 +1,397 @@
+{
+  "info": {
+    "_postman_id": "a50f0042-3116-4677-bd83-ca492f5b3c83",
+    "name": "RNGSequencer",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "27873666"
+  },
+  "item": [
+    {
+      "name": "track/<0-3>/step/<0-15>/enabled",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"enabled\": true\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:5000/track/0/step/0/enabled",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "5000",
+          "path": [
+            "track",
+            "0",
+            "step",
+            "0",
+            "enabled"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "track/<0-3>/step/<0-15>/pitch",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"pitch\": 60\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:5000/track/0/step/0/pitch",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "5000",
+          "path": [
+            "track",
+            "0",
+            "step",
+            "0",
+            "pitch"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "track/<0-3>/step/<0-15>/velocity",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"velocity\": 90\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:5000/track/0/step/0/velocity",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "5000",
+          "path": [
+            "track",
+            "0",
+            "step",
+            "0",
+            "velocity"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "track/<0-3>/step/<0-15>/pan",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"pan\": 1\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:5000/track/0/step/0/pan",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "5000",
+          "path": [
+            "track",
+            "0",
+            "step",
+            "0",
+            "pan"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "track/<0-3>/step/<0-15>/delay-mix",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"delay_mix\": 0.5\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:5000/track/0/step/0/delay-mix",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "5000",
+          "path": [
+            "track",
+            "0",
+            "step",
+            "0",
+            "delay-mix"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "track/<0-3>/step/<0-15>/randomize",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"param\": \"velocity\",\r\n    \"enabled\": false\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:5000/track/0/step/0/randomize",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "5000",
+          "path": [
+            "track",
+            "0",
+            "step",
+            "0",
+            "randomize"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "track/<0-3>/step/<0-15>/random-range",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"param\": \"velocity\",\r\n    \"min\": 20,\r\n    \"max\": 100\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:5000/track/0/step/0/random-range",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "5000",
+          "path": [
+            "track",
+            "0",
+            "step",
+            "0",
+            "random-range"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "track/<0-3>/step/<0-15>/random-set",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"param\": \"velocity\",\r\n    \"values\": [ 20, 60, 100 ]\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:5000/track/0/step/0/random-set",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "5000",
+          "path": [
+            "track",
+            "0",
+            "step",
+            "0",
+            "random-set"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "play",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:5000/play",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "5000",
+          "path": [
+            "play"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "stop",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:5000/stop",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "5000",
+          "path": [
+            "stop"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "pause",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:5000/pause",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "5000",
+          "path": [
+            "pause"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "bpm",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"bpm\": 180\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:5000/bpm",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "5000",
+          "path": [
+            "bpm"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "state",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:5000/state",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "5000",
+          "path": [
+            "state"
+          ]
+        }
+      },
+      "response": []
+    }
+  ]
+}
